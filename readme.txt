@@ -32,3 +32,13 @@ Whether you need seamless package tracking or a user-friendly way to manage deli
 10. Preload City, Zone & Area (Settings)
 11. Bulk Order Modal Preload Prompt
 12. Bulk Order Modal Grid View
+
+== Changelog ==
+
+= 2.1.3 =
+* New: Auto-generate a random 40-character webhook secret on first setup.
+* New: Mask Client ID, Client Secret, and Client Webhook Secret fields with show/hide eye icons.
+* New: Display toast notifications for all single and bulk order creation errors.
+* Improved: Verify webhook `X-Pathao-Signature` using REST request headers and `hash_equals()`.
+* Fix: Show Save Settings button when editing Client Webhook Secret.
+* Fix: Prevent JS errors during single and bulk order creation when API returns a general error message.
